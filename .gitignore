@@ -1,0 +1,21 @@
+# Python & C++ build artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+src/build/
+src/*.so
+
+# Training logs & temporary outputs
+logs/
+runs/
+*.log
+events.out.tfevents.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
